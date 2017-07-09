@@ -16,7 +16,7 @@ Just replace %USER% with your username.
 ![](https://github.com/lbundg/staff2know/blob/master/pic/atom_path.png)
 
 
-after it go to your github repo and click "clone or download" - button and copy the url.
+after it go to your github repo and click "clone or download" - button and copy the URL.
 
 ![](https://github.com/lbundg/staff2know/blob/master/pic/github_clone.png)
 When done,go back to atom and press ctrl + shift + p then type gitclone. 
@@ -24,8 +24,11 @@ When done,go back to atom and press ctrl + shift + p then type gitclone.
 
 pate the URL in the field and hit enter. 
 
-
-
+Now you can start coding!
+If you want to commit your code to the repo you save your files (ctrl + s) then you can open the git sidebar on the right side. Click "Stage All".
 ![](https://github.com/lbundg/staff2know/blob/master/pic/Bildschirmfoto%20von%20%C2%BB2017-07-09%2019-16-26%C2%AB.png)
+Write a short comment to explain your work and hit commit.
 ![](https://github.com/lbundg/staff2know/blob/master/pic/Bildschirmfoto%20von%20%C2%BB2017-07-09%2019-17-08%C2%AB.png)
+When you want to push all your work you can use the arrow, down in the windowbar.
+Then comment a overview of all changes and push.
 ![](https://github.com/lbundg/staff2know/blob/master/pic/Bildschirmfoto%20von%20%C2%BB2017-07-09%2019-17-21%C2%AB.png)
