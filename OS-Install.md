@@ -28,3 +28,8 @@ To do:
 * save and restart
 
 * select your language and your keyboard interface  i thinh that if everthing for now so boot Elementary OS.
+
+* when booted the install window should pop up automatically. 
+* follow te Install guide, its simple 
+* i recommend to encrypt the drive with LUKS 
+## NEVER FORGET YOUR LUKS PASSWORD!!! 
