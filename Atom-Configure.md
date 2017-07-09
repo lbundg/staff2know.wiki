@@ -26,6 +26,6 @@ pate the URL in the field and hit enter.
 
 
 
-https://github.com/lbundg/staff2know/blob/master/pic/Bildschirmfoto%20von%20%C2%BB2017-07-09%2019-16-26%C2%AB.png)
-https://github.com/lbundg/staff2know/blob/master/pic/Bildschirmfoto%20von%20%C2%BB2017-07-09%2019-17-08%C2%AB.png)
-https://github.com/lbundg/staff2know/blob/master/pic/Bildschirmfoto%20von%20%C2%BB2017-07-09%2019-17-21%C2%AB.png)
+![](https://github.com/lbundg/staff2know/blob/master/pic/Bildschirmfoto%20von%20%C2%BB2017-07-09%2019-16-26%C2%AB.png)
+![](https://github.com/lbundg/staff2know/blob/master/pic/Bildschirmfoto%20von%20%C2%BB2017-07-09%2019-17-08%C2%AB.png)
+![](https://github.com/lbundg/staff2know/blob/master/pic/Bildschirmfoto%20von%20%C2%BB2017-07-09%2019-17-21%C2%AB.png)
