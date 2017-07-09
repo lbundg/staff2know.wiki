@@ -22,3 +22,9 @@ You need:
 
 To do:
 * Start rufus and select the ISO file. after this you choose the dd option in the dropdown next to the ISO.
+
+* when USBStick is bootable, stick it to the notebook and start the BIOS Menu. (F11 or del or ESC or F2)
+* leaf UEFI mode enabled, disable fast boot and securboot. change the bootpriority to boot from USB fist.
+* save and restart
+
+* select your language and your keyboard interface  i thinh that if everthing for now so boot Elementary OS.
