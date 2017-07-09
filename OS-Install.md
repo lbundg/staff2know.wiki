@@ -6,11 +6,11 @@
 
 [install guide from Elementary](https://elementary.io/docs/installation#creating-an-installation-medium) did not work for me.
 
-## from Windows
+## from Windows to UEFI
 
 ### make USB bootable
 
-You will need:
+You need:
 * Hardware
   * Laptop
   * USBStick with at least 4 GB.
@@ -18,4 +18,7 @@ You will need:
 * Software
    * Download the tool [rufus](http://rufus.akeo.ie/).
    * Download the [Elementary OS ISO](https://elementary.io/). 
-     just select custom and type "0".
+     (just select custom and type "0".)
+
+To do:
+* Start rufus and select the ISO file. after this you choose the dd option in the dropdown next to the ISO.
