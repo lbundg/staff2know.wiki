@@ -13,7 +13,7 @@ Click on "Open Installer" and search for "Gitclone".
 After the package is installed open the Settings and change the path like in the image.
 Just replace %USER% with your username.
 
-https://github.com/lbundg/staff2know/blob/master/pic/atom_path.png
+![](https://github.com/lbundg/staff2know/blob/master/pic/atom_path.png)
 
 after it go to your github repo and click "clone or download" - button and copy the url.
 
