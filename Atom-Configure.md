@@ -25,10 +25,18 @@ When done,go back to atom and press ctrl + shift + p then type gitclone.
 pate the URL in the field and hit enter. 
 
 Now you can start coding!
+
+## Push
+
 If you want to commit your code to the repo you save your files (ctrl + s) then you can open the git sidebar on the right side. Click "Stage All".
+
 ![](https://github.com/lbundg/staff2know/blob/master/pic/Bildschirmfoto%20von%20%C2%BB2017-07-09%2019-16-26%C2%AB.png)
-Write a short comment to explain your work and hit commit.
+
+write a short comment to explain your work and hit commit.
+
 ![](https://github.com/lbundg/staff2know/blob/master/pic/Bildschirmfoto%20von%20%C2%BB2017-07-09%2019-17-08%C2%AB.png)
+
 When you want to push all your work you can use the arrow, down in the windowbar.
 Then comment a overview of all changes and push.
+
 ![](https://github.com/lbundg/staff2know/blob/master/pic/Bildschirmfoto%20von%20%C2%BB2017-07-09%2019-17-21%C2%AB.png)
