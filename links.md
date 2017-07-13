@@ -17,6 +17,7 @@
 
 ## google
 ## apple
+(openvpn auf apple vpn api)(https://developer.apple.com/documentation/networkextension/nevpnmanager)
 
 # DEV
 
