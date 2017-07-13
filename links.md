@@ -21,7 +21,7 @@ node.js
 python
 [tensor flow](https://www.tensorflow.org/)
 
-Atom
+[Atom](https://atom.io/)
 
 # Packets
 
