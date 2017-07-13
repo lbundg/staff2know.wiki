@@ -1,0 +1,30 @@
+# IOZ:
+
+(https://www.youtube.com/watch?v=_RjfoNnxKGA)
+[jonny five](https://github.com/rwaldron/johnny-five)
+
+# WEB:
+
+[WASM](http://webassembly.org/)
+
+
+
+
+# app
+
+[Swift](https://developer.apple.com/swift/)
+
+# DEV
+
+node.js
+python
+[tensor flow](https://www.tensorflow.org/)
+
+Atom
+
+# Packets
+
+npm
+PPA
+[homebrew](https://github.com/Homebrew/brew)
+
