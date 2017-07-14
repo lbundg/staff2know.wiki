@@ -1,6 +1,6 @@
 # IOZ:
 
-(https://www.youtube.com/watch?v=_RjfoNnxKGA)
+https://www.youtube.com/watch?v=_RjfoNnxKGA
 
 [jonny five](https://github.com/rwaldron/johnny-five)
 
@@ -22,7 +22,8 @@
 # DEV
 
 node.js
-python
+python 
+
 [tensor flow](https://www.tensorflow.org/)
 
 [Atom](https://atom.io/)
@@ -31,7 +32,9 @@ python
 
 # Packets
 
-npm
-PPA
+npm 
+
+PPA 
+
 [homebrew](https://github.com/Homebrew/brew)
 
