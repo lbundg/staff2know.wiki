@@ -21,7 +21,8 @@ https://www.youtube.com/watch?v=_RjfoNnxKGA
 
 # DEV
 
-node.js
+node.js 
+
 python 
 
 [tensor flow](https://www.tensorflow.org/)
