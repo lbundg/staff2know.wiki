@@ -12,8 +12,9 @@ https://www.youtube.com/watch?v=_RjfoNnxKGA
 
 
 # app
-
-[Swift](https://developer.apple.com/swift/)
+- swift
+        [Swift](https://developer.apple.com/swift/)
+            [Swift syntax sheet](http://codewithchris.com/code/CWC-SwiftCheatSheet-v1.pdf)
 
 [SecureHub](https://play.google.com/store/apps/details?id=com.zenprise&hl=de)
 
