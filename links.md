@@ -18,6 +18,8 @@ https://www.youtube.com/watch?v=_RjfoNnxKGA
 
    -- [Swift syntax sheet](http://codewithchris.com/code/CWC-SwiftCheatSheet-v1.pdf)
 
+  - [Swfift githubpage / almost all you need](https://github.com/apple/swift)
+
 [SecureHub](https://play.google.com/store/apps/details?id=com.zenprise&hl=de)
 
 ## google
