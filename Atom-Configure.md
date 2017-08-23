@@ -26,6 +26,16 @@ pate the URL in the field and hit enter.
 
 Now you can start coding!
 
+## git config
+
+navigate wit your terminal to to git folder you just cloned and type:
+
+git config user.name "%NAME%"\n
+
+git config user.email "%EMAIL%"
+
+git add *
+
 ## Push
 
 If you want to commit your code to the repo you save your files (ctrl + s) then you can open the git sidebar on the right side. Click "Stage All".
