@@ -20,6 +20,20 @@ https://www.youtube.com/watch?v=_RjfoNnxKGA
 
   - [Swfift githubpage / almost all you need](https://github.com/apple/swift)
 
+ - [Interessante Links:](http://www.swift-blog.de/swift-lernen/)
+
+ - [GitHub in xcode clonen:](https://github.com/blog/2375-clone-in-xcode)
+
+ - [In xcode commiezen, pullen und pushen:](https://stackoverflow.com/questions/12698482/add-xcode-project-to-github-repo)
+
+ - [Swift frameworks:](https://github.com/Wolg/awesome-swift)
+
+ - [Swift cheatsheet:](https://github.com/ochococo/Design-Patterns-In-Swift)
+
+
+ - [Swift sandbox:](https://swift.sandbox.bluemix.net/#/repl)
+
+
 [SecureHub](https://play.google.com/store/apps/details?id=com.zenprise&hl=de)
 
 ## google
