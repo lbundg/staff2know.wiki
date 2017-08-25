@@ -33,6 +33,8 @@ https://www.youtube.com/watch?v=_RjfoNnxKGA
 
  - [Swift sandbox:](https://swift.sandbox.bluemix.net/#/repl)
 
+ - [video tictactoe idee](https://www.youtube.com/watch?v=WRm5u-goLUw) 
+
 
 [SecureHub](https://play.google.com/store/apps/details?id=com.zenprise&hl=de)
 
