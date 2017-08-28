@@ -7,4 +7,6 @@ Start Xcode
 klick "Checkout an existing Projekt"
 
 then copy the GitHub link into to bottom field "Or enter repository location"
+![check out](https://github.com/lbundg/staff2know/blob/master/pic/check%20out.png)
+
 
